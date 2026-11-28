@@ -56,11 +56,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://msaqer.github.io/ai-explorations.html</loc>
-    <lastmod>2026-11-21</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://msaqer.github.io/publications/calibrated_membership_inference_ictai2026.html</loc>
     <lastmod>2026-11-21</lastmod>
     <priority>0.7</priority>
@@ -161,6 +156,10 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://msaqer.github.io/pdfs/Abusaqer_Poster_MMLS2024_Twitter_User_Sentiments.pdf</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://msaqer.github.io/pdfs/Analyzing_Ransomware_Incidents_Healthcare_MICS2025.pdf</loc>
     <priority>0.6</priority>
   </url>
@@ -182,6 +181,14 @@
   </url>
   <url>
     <loc>https://msaqer.github.io/pdfs/Global_Echoes_FIFA_MICS2024.pdf</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://msaqer.github.io/pdfs/Khan_Abusaqer_Poster_Data_Poisoning.pdf</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://msaqer.github.io/pdfs/Novak_Abusaqer_Poster_Membership_Inference_SST2.pdf</loc>
     <priority>0.6</priority>
   </url>
   <url>
