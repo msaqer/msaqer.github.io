@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" role="img" aria-labelledby="t d">
+  <title id="t">CTGL pipeline</title>
+  <desc id="d">Posts about a specific cyber incident pass through incident-centric detection, relevance grading with engineered feature groups, and prioritizing and labeling into High, Medium, Low, or Irrelevant, producing a prioritized view for analyst triage.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+    <style>
+      .box { fill: #ffffff; stroke: #D32F2F; stroke-width: 2; }
+      .io { fill: #f3f3f3; stroke: #9e9e9e; stroke-width: 1.5; }
+      .step { font: 700 12px Arial, Helvetica, sans-serif; fill: #D32F2F; letter-spacing: 0.5px; }
+      .stepio { font: 700 12px Arial, Helvetica, sans-serif; fill: #666; letter-spacing: 0.5px; }
+      .head { font: 700 15px Arial, Helvetica, sans-serif; fill: #222; }
+      .body { font: 12.5px Arial, Helvetica, sans-serif; fill: #444; }
+      .tag { font: 700 11.5px Arial, Helvetica, sans-serif; }
+      .link { stroke: #555; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <!-- 1: input -->
+  <rect class="io" x="6" y="30" width="172" height="190" rx="12"/>
+  <text class="stepio" x="20" y="54">INPUT</text>
+  <text class="head" x="20" y="78">Incident stream</text>
+  <text class="body" x="20" y="102">Posts that mention a</text>
+  <text class="body" x="20" y="120">specific cyber incident,</text>
+  <text class="body" x="20" y="138">such as the 2020 UHS</text>
+  <text class="body" x="20" y="156">ransomware attack</text>
+
+  <path class="link" d="M180,125 L210,125"/>
+
+  <!-- 2: detection -->
+  <rect class="box" x="212" y="30" width="172" height="190" rx="12"/>
+  <text class="step" x="226" y="54">STEP 1</text>
+  <text class="head" x="226" y="78">Incident-centric</text>
+  <text class="head" x="226" y="96">detection</text>
+  <text class="body" x="226" y="120">Keeps the posts that</text>
+  <text class="body" x="226" y="138">are plausibly relevant</text>
+  <text class="body" x="226" y="156">to the incident</text>
+
+  <path class="link" d="M386,125 L416,125"/>
+
+  <!-- 3: grading -->
+  <rect class="box" x="418" y="30" width="172" height="190" rx="12"/>
+  <text class="step" x="432" y="54">STEP 2</text>
+  <text class="head" x="432" y="78">Relevance grading</text>
+  <text class="body" x="432" y="102">Scores each post from</text>
+  <text class="body" x="432" y="120">engineered feature</text>
+  <text class="body" x="432" y="138">groups: organization</text>
+  <text class="body" x="432" y="156">terms, cybersecurity</text>
+  <text class="body" x="432" y="174">indicators, warnings,</text>
+  <text class="body" x="432" y="192">and media signals</text>
+
+  <path class="link" d="M592,125 L622,125"/>
+
+  <!-- 4: labeling -->
+  <rect class="box" x="624" y="30" width="172" height="190" rx="12"/>
+  <text class="step" x="638" y="54">STEP 3</text>
+  <text class="head" x="638" y="78">Prioritizing and</text>
+  <text class="head" x="638" y="96">labeling</text>
+  <text class="body" x="638" y="120">Converts scores into</text>
+  <text class="body" x="638" y="138">relevance categories</text>
+  <rect x="638" y="152" width="66" height="22" rx="11" fill="#D32F2F"/>
+  <text class="tag" x="671" y="167" fill="#fff" text-anchor="middle">High</text>
+  <rect x="710" y="152" width="72" height="22" rx="11" fill="#ef9a9a"/>
+  <text class="tag" x="746" y="167" fill="#4a0d0d" text-anchor="middle">Medium</text>
+  <rect x="638" y="180" width="56" height="22" rx="11" fill="#ffcdd2"/>
+  <text class="tag" x="666" y="195" fill="#4a0d0d" text-anchor="middle">Low</text>
+  <rect x="700" y="180" width="82" height="22" rx="11" fill="#e0e0e0"/>
+  <text class="tag" x="741" y="195" fill="#333" text-anchor="middle">Irrelevant</text>
+
+  <path class="link" d="M798,125 L828,125"/>
+
+  <!-- 5: output -->
+  <rect class="io" x="830" y="30" width="164" height="190" rx="12"/>
+  <text class="stepio" x="844" y="54">OUTPUT</text>
+  <text class="head" x="844" y="78">Analyst view</text>
+  <text class="body" x="844" y="102">Prioritized, labeled</text>
+  <text class="body" x="844" y="120">posts for triage</text>
+  <text class="body" x="844" y="138">and analysis</text>
+</svg>
