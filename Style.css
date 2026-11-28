@@ -425,6 +425,8 @@ footer a { color: #fff; text-decoration: underline; }
 .pub-list { list-style: none; padding-left: 0; }
 .pub-list li { margin-bottom: 12px; line-height: 1.55; padding-left: 3.4em; text-indent: -3.4em; }
 .pub-label { display: inline-block; min-width: 3.4em; text-indent: 0; font-weight: bold; color: #D32F2F; }
+/* The hanging indent above is inherited by inline-block icons (Font Awesome, Academicons) and shifted them left; reset it inside entries. */
+.pub-list li * { text-indent: 0; }
 .pub-links a { margin-right: 10px; font-size: 13px; font-weight: bold; color: #D32F2F; text-decoration: none; white-space: nowrap; }
 .news-list { list-style: none; padding-left: 0; }
 .news-list li { margin-bottom: 10px; line-height: 1.55; }
